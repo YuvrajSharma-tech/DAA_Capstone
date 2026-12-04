@@ -1,0 +1,14 @@
+{
+  "vehicles": 2,
+  "capacity": 12,
+  "parcels": [
+    {"id":"P101","name":"Medical kit","weight":3,"deadline":"10:30","priority":5,"destination":"North Market"},
+    {"id":"P102","name":"Books bundle","weight":5,"deadline":"13:00","priority":2,"destination":"City Library"},
+    {"id":"P103","name":"Electronics","weight":4,"deadline":"11:15","priority":4,"destination":"Tech Park"},
+    {"id":"P104","name":"Documents","weight":1,"deadline":"09:45","priority":5,"destination":"Court Road"},
+    {"id":"P105","name":"Clothing box","weight":6,"deadline":"16:00","priority":1,"destination":"Lake View"},
+    {"id":"P106","name":"Grocery parcel","weight":2,"deadline":"12:00","priority":3,"destination":"Green Avenue"},
+    {"id":"P107","name":"Laptop","weight":3,"deadline":"10:50","priority":5,"destination":"Tech Park"},
+    {"id":"P108","name":"Kitchen items","weight":4,"deadline":"15:30","priority":2,"destination":"Old Town"}
+  ]
+}
