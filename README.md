@@ -52,7 +52,7 @@ python3 backend/server.py
 In another terminal:
 
 ```bash
-cd courier_planner_react/frontend
+cd frontend
 npm install
 npm run dev
 ```
